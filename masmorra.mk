@@ -1,4 +1,4 @@
-MASMORRA_VERSION = 1.0
+MASMORRA_VERSION = 2.0
 MASMORRA_SITE = $(BR2_EXTERNAL_AINOL_PATH)/package/masmorra/src
 MASMORRA_SITE_METHOD = local
 # código: GPL-3.0+ (como os outros pacotes nossos); arte (tiles.png): Kenney "Tiny Dungeon" 1.0, CC0
