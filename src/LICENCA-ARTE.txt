@@ -1,0 +1,24 @@
+Arte do Brisa Masmorra (tiles.png)
+
+tiles.png = Tilemap/tilemap_packed.png do pacote "Tiny Dungeon" 1.0, de Kenney (www.kenney.nl), sem alterações.
+Licença: Creative Commons Zero (CC0) - http://creativecommons.org/publicdomain/zero/1.0/
+Origem: https://kenney.nl/assets/tiny-dungeon (baixado em 15/12/2026)
+  kenney_tiny-dungeon.zip: 98530 bytes, sha256 c109438ab06f65fd80f9b2686a4cf9c7c11dc64444b47333ec71d602f8bb5fc7
+  tiles.png:                5294 bytes, sha256 d24e60a41e4ac7a745c0304dfde121143688557f40215f23221c29cfe683825f
+
+Texto original da licença (License.txt do pacote):
+
+	Tiny Dungeon (1.0)
+
+	Created/distributed by Kenney (www.kenney.nl)
+	Creation date: 05-07-2022
+
+			------------------------------
+
+	License: (Creative Commons Zero, CC0)
+	http://creativecommons.org/publicdomain/zero/1.0/
+
+	This content is free to use in personal, educational and commercial projects.
+	Support us by crediting Kenney or www.kenney.nl (this is not mandatory)
+
+O código do jogo (masmorra.c) é GPL-3.0 ou posterior, como os outros programas do Brisa OS.

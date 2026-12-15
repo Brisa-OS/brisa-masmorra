@@ -1,0 +1,9 @@
+config BR2_PACKAGE_MASMORRA
+	bool "masmorra"
+	depends on BR2_PACKAGE_XORG7
+	select BR2_PACKAGE_XLIB_LIBX11
+	select BR2_PACKAGE_CAIRO
+	select BR2_PACKAGE_CAIRO_PNG
+	help
+	  Brisa Masmorra: RPG de masmorra por turnos (estilo Pixel Dungeon), nativo e feito para o toque.
+	  Arte: Kenney "Tiny Dungeon" (CC0).
